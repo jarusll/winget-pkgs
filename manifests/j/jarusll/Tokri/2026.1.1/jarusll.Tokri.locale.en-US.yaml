@@ -1,0 +1,28 @@
+# Created with YamlCreate.ps1 v2.7.1 $debug=NVS0.CRLF.5-1-26100-7462.Win32NT
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: jarusll.Tokri
+PackageVersion: 2026.1.1
+PackageLocale: en-US
+Publisher: Suraj Yadav
+# PublisherUrl:
+PublisherSupportUrl: https://github.com/jarusll/tokri
+# PrivacyUrl:
+Author: Suraj Yadav
+PackageName: Tokri
+PackageUrl: https://github.com/jarusll/tokri
+License: MIT
+# LicenseUrl:
+# Copyright:
+# CopyrightUrl:
+ShortDescription: A desktop basket to drag and drop text, URLs, images, and files.
+# Description:
+# Moniker:
+# Tags:
+# ReleaseNotes:
+# ReleaseNotesUrl:
+# PurchaseUrl:
+# InstallationNotes:
+# Documentations:
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
