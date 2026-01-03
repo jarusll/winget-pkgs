@@ -1,0 +1,18 @@
+# Created with YamlCreate.ps1 v2.7.1 $debug=NVS0.CRLF.5-1-26100-7462.Win32NT
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: jarusll.Tokri
+PackageVersion: 2026.1.1.0
+InstallerLocale: en-US
+InstallerType: zip
+ReleaseDate: 2026-01-01
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Tokri.exe
+  InstallerUrl: https://github.com/jarusll/tokri/releases/download/v2026.01.01/Tokri.zip
+  InstallerSha256: D0D7C5F76E9B0E25157048CDA892030FCA8D9897BBC0B4E25C8F9A6FC0147F4E
+ManifestType: installer
+ManifestVersion: 1.12.0
